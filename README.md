@@ -18,7 +18,8 @@ Here are some ideas to get you started:
   ### current projects:
   - [NeuroNotes](https://neuronotes.dev/) - All-On-One-Screen Productivity Tool.
   - [PeerDrop](https://peerdrop.pages.dev/) - True P2P File and Clipboard Sharing Tool.
-  - [Skrinkr](https://github.com/feelvm/shrinkr) - Tool to shrink and/or convert your media files.
+  - [Skrinkr](https://github.com/feelvm/shrinkr) - Tool to Shrink and/or Convert Your Media Files.
+  - [Docmil](https://docmil.app/) - Convert Your PDF Files to Fully Reconstructed DOCX Documents.
   - [fbmp](https://github.com/feelvm/fbmp) - Facebook Marketplace Focus Browser Extension with Listing Saving.
   - [W11-LTS](https://github.com/feelvm/Windows-11-LTS) - Gutted Windows 11 .iso optimized for Privacy and Performance.
   - [osu! Map Manager](https://github.com/feelvm/osu-map-manager) - Tool to Manage osu! Maps Based on Parameters and Creating Collections.
